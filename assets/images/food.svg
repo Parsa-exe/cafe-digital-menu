@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="غذا">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8ead6"/><stop offset="1" stop-color="#e7c9a1"/></linearGradient></defs>
+<rect width="300" height="300" rx="28" fill="url(#bg)"/>
+<circle cx="244" cy="52" r="30" fill="#fff" opacity=".22"/><circle cx="45" cy="246" r="42" fill="#fff" opacity=".16"/>
+<ellipse cx="150" cy="180" rx="115" ry="74" fill="#fff4e5"/><ellipse cx="150" cy="180" rx="91" ry="55" fill="#d5a56a"/><path d="M83 183q65-76 134 0-67 65-134 0" fill="#6e8d55"/><circle cx="128" cy="160" r="18" fill="#d95e52"/><circle cx="176" cy="194" r="16" fill="#e8c66c"/><path d="M103 206q45-30 91-4" fill="none" stroke="#fff1d9" stroke-width="9" stroke-linecap="round"/></svg>
